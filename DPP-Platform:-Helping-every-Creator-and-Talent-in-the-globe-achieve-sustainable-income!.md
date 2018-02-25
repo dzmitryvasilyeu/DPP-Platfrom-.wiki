@@ -1,0 +1,11 @@
+ DPP-Platform is to be a big-data friendly partnering and affiliating multi-systems integrated platform that supports big data-driven projects aimed at developing and implementing products and services actually-harvesting the untapped business-making value. 
+
+By operating business and human resources big-data fundamentals and aiming at building functional business intelligence predictive problem-solving and solution-finding models, DPP-Platform is designed to integrate many back-end systems (sub-platforms), such as for instance DPP-Coins Discounter System, to facilitate the development of given project to be assisted with collaborative team, in particular VDA PRODUCTION COLLABORATORS multidisciplinary team, and to allow project-fundraising via processing of crypto-currency payments. The functional business intelligence models based on theoretical explanation, hands-on practices and proof-of-concept experiences are addressing to helping data scientists and project managers to completely rely on them for understanding of IP-assets-based start-up business making. Such business-making understanding sets the “Agile-Prop” MUTUAL-KEEPING-CONFIDENTIALITY framework and “Intellectual Property Registry” functional business intelligence guidelines to secure “undisclosed commercial information”, “trade secret” and “know-how” (unregistered forms of the intellectual property) solely owned by DPP-Platform membership-based users.
+
+AGILE-PROP QUALITY PROJECT MANAGEMENT FRAMEWORK is scoping to providing administrative leadership in respect of creating, developing and accomplishing innovative projects based on unregistered forms of the intellectual property.
+
+The start-up company that will be operating DPP-Platform might be partnered with a business entity (with 100% foreign capital), not limited by the place of its location and registration within the country’s borders, seeking for Belarus Hi-Tech Park residency registration to gain blockchain digital economy based business-making preferences guaranteed by local legislation.
+
+[https://dimanasusprophecy.blogspot.com.by/p/blog-page_14.html](https://dimanasusprophecy.blogspot.com.by/p/blog-page_14.html)
+
+![](https://2.bp.blogspot.com/-Z3V7g_vIrxg/WmC_1jQcGAI/AAAAAAAAAs8/qqjG0ZuV_SM086mtOwM6vQY25bzarqYsACPcBGAYYCw/s1600/web-platform-dimanasus_prophecy.gif)
